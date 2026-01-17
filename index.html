@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FrameFindr - აღმოაჩინე ფილმების სამყარო">
+    <title>FrameFindr - Movie Discovery Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="nav__logo">
+                    <span class="logo-icon">🎬</span>
+                    <h1 class="logo-text">FrameFindr</h1>
+                </div>
+                
+                <ul class="nav__menu" id="navMenu">
+                    <li class="nav__item"><a href="#home" class="nav__link">მთავარი</a></li>
+                    <li class="nav__item"><a href="#trending" class="nav__link">ტრენდული</a></li>
+                    <li class="nav__item"><a href="#search" class="nav__link">ძებნა</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">ჩვენ შესახებ</a></li>
+                </ul>
+
+                <button class="burger" id="burger" aria-label="Menu">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero__content">
+                <h2 class="hero__title">აღმოაჩინე ფილმების მაგიური სამყარო</h2>
+                <p class="hero__subtitle">ათასობით ფილმი, სერიალი და ინფორმაცია ერთ ადგილას</p>
+                <div class="hero__search">
+                    <input 
+                        type="text" 
+                        class="hero__search-input" 
+                        id="heroSearchInput"
+                        placeholder="მოძებნე ფილმი სახელით..."
+                        aria-label="Search for movies">
+                    <button class="hero__search-btn" id="heroSearchBtn">
+                        <span>ძებნა</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="hero__decoration"></div>
+    </section>
+
+    <section class="featured" id="trending">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">რჩეული ფილმები</h2>
+                <p class="section-subtitle">საუკეთესო ფილმები რომლებიც უნდა ნახო</p>
+            </div>
+            
+            <div class="movies-grid" id="featuredMovies">
+                <div class="movie-card skeleton">
+                    <div class="skeleton-poster"></div>
+                    <div class="skeleton-content"></div>
+                </div>
+                <div class="movie-card skeleton">
+                    <div class="skeleton-poster"></div>
+                    <div class="skeleton-content"></div>
+                </div>
+                <div class="movie-card skeleton">
+                    <div class="skeleton-poster"></div>
+                    <div class="skeleton-content"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="search-results" id="search">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ძებნის შედეგები</h2>
+                <div class="search-bar">
+                    <input 
+                        type="text" 
+                        class="search-input" 
+                        id="searchInput"
+                        placeholder="შეიყვანე ფილმის სახელი..."
+                        aria-label="Search input">
+                    <button class="search-btn" id="searchBtn">ძებნა</button>
+                </div>
+            </div>
+            
+            <div class="search-results__content" id="searchResults">
+                <p class="search-placeholder">მოძებნე სასურველი ფილმი ან სერიალი</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about__content">
+                <div class="about__text">
+                    <h2 class="about__title">რატომ FrameFindr?</h2>
+                    <p class="about__description">
+                        FrameFindr არის თანამედროვე პლატფორმა, რომელიც გაძლევს შესაძლებლობას 
+                        მარტივად იპოვო ინფორმაცია ნებისმიერ ფილმზე ან სერიალზე. ჩვენი მონაცემთა 
+                        ბაზა მუდმივად განახლებადია და მოიცავს ათასობით კინოფილმს მთელი მსოფლიოდან.
+                    </p>
+                    <div class="about__features">
+                        <div class="feature">
+                            <span class="feature__icon">🔍</span>
+                            <h3 class="feature__title">მარტივი ძებნა</h3>
+                            <p class="feature__text">იპოვე ნებისმიერი ფილმი წამებში</p>
+                        </div>
+                        <div class="feature">
+                            <span class="feature__icon">⭐</span>
+                            <h3 class="feature__title">დეტალური ინფორმაცია</h3>
+                            <p class="feature__text">სრული მონაცემები რეიტინგებით</p>
+                        </div>
+                        <div class="feature">
+                            <span class="feature__icon">🎯</span>
+                            <h3 class="feature__title">რჩეული კოლექცია</h3>
+                            <p class="feature__text">საუკეთესო ფილმები ერთ ადგილას</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <span class="logo-icon">🎬</span>
+                    <h3 class="logo-text">FrameFindr</h3>
+                    <p class="footer__tagline">შენი კინო პორტალი</p>
+                </div>
+                <div class="footer__info">
+                    <p class="footer__text">© 2026 FrameFindr. ყველა უფლება დაცულია.</p>
+                    <p class="footer__text">Powered by OMDb API</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="movieModal">
+        <div class="modal__overlay" id="modalOverlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="modalClose">&times;</button>
+            <div class="modal__body" id="modalBody">
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
